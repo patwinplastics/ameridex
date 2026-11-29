@@ -86,6 +86,55 @@
 .bg-navy .ho-phone { color: #fff; }
 .ho-phone-line { margin-top: 1.15rem; margin-bottom: 0; }
 .ho-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.ho-hero-grid { display: grid; grid-template-columns: 1fr; gap: 1.75rem; align-items: center; }
+@media (min-width: 900px) {
+  .ho-hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 2.25rem; }
+}
+.ho-hero-photo { margin: 0; }
+.ho-hero-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 34px rgba(0,0,0,0.28);
+}
+.ho-photo { margin: 0 0 2rem; }
+.ho-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(10,42,78,0.12);
+}
+.ho-ideas-photos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 0 0 2rem;
+}
+@media (min-width: 768px) {
+  .ho-ideas-photos {
+    grid-template-columns: 1.15fr 1fr;
+    grid-template-areas:
+      "gameday gameday"
+      "kitchen kids";
+  }
+  .ho-ideas-photos .ho-photo-gameday { grid-area: gameday; }
+  .ho-ideas-photos .ho-photo-kitchen { grid-area: kitchen; }
+  .ho-ideas-photos .ho-photo-kids { grid-area: kids; }
+  .ho-ideas-photos .ho-photo { margin: 0; }
+}
+.ho-buy-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+@media (min-width: 768px) {
+  .ho-buy-split { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.65fr); gap: 2.25rem; }
+}
+.ho-buy-split .section-head { margin-bottom: 0; }
+.ho-buy-split .ho-photo { margin: 0; }
 </style>
 </head>
 <body>
@@ -128,7 +177,8 @@
 <main id="main">
 <!-- BREADCRUMB:START --><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Homeowners</span></li></ol></nav><!-- BREADCRUMB:END -->
 <section class="page-hero">
-<div class="container">
+<div class="container ho-hero-grid">
+<div class="ho-hero-copy">
 <span class="eyebrow">For homeowners</span>
 <h1>Plan the Dry Space Under Your Deck</h1>
 <p>AmeriDex is one complete package: PVC deck boards locked onto the black Dexerdry seal. Rain sheds off the surface, and the space below stays dry.</p>
@@ -139,6 +189,10 @@
 </div>
 <p class="ho-phone-line">Or call <a class="ho-phone" href="tel:18002179206">800-217-9206</a></p>
 </div>
+<figure class="ho-hero-photo">
+<img alt="A family of four eats dinner at a table on a dry patio under a finished white soffit ceiling." fetchpriority="high" height="720" loading="eager" src="assets/img/lifestyle/hero-family-dinner-under-deck.jpg" width="1280"/>
+</figure>
+</div>
 </section>
 
 <section class="section-pad bg-offwhite">
@@ -147,6 +201,9 @@
 <h2 style="color:var(--navy)">Get a Dry Space Under Your Deck</h2>
 <p>AmeriDex is one complete package. PVC deck boards lock onto the black Dexerdry seal so rain sheds off the surface and the space below stays dry.</p>
 </div>
+<figure class="ho-photo">
+<img alt="A woman sits in an armchair with a cup of coffee in the dry space under a deck." height="864" loading="lazy" src="assets/img/lifestyle/morning-coffee-dry-space.jpg" width="1152"/>
+</figure>
 <div class="ho-grid">
 <a class="ho-card" href="dry-space-under-deck.html"><h3>Dry Space Under a Deck</h3><p>What it takes to keep the space under a deck dry.</p><span class="ho-go">Read the guide</span></a>
 <a class="ho-card" href="how-system-works.html"><h3>How the System Works</h3><p>How the boards and the black Dexerdry seal fit together.</p><span class="ho-go">See the system</span></a>
@@ -191,6 +248,17 @@
 <div class="section-head">
 <h2 style="color:var(--navy)">Ideas for the Space Below</h2>
 <p>A dry space under the deck can be a kitchen, a gym, a place to park, or a quiet spot for storage.</p>
+</div>
+<div class="ho-ideas-photos">
+<figure class="ho-photo ho-photo-gameday">
+<img alt="Friends watch a game on a TV mounted under a deck in a dry evening seating area." height="720" loading="lazy" src="assets/img/lifestyle/game-day-tv-under-deck.jpg" width="1280"/>
+</figure>
+<figure class="ho-photo ho-photo-kitchen">
+<img alt="A couple cooks at an outdoor kitchen in the dry space under a finished deck soffit." height="864" loading="lazy" src="assets/img/lifestyle/outdoor-kitchen-grill-under-deck.jpg" width="1152"/>
+</figure>
+<figure class="ho-photo ho-photo-kids">
+<img alt="Two children play a board game on a dry rug under a deck while rain falls in the yard beyond the posts." height="1024" loading="lazy" src="assets/img/lifestyle/kids-playing-rainy-day-under-deck.jpg" width="1024"/>
+</figure>
 </div>
 <div class="ho-grid">
 <a class="ho-card" href="outdoor-kitchen-under-deck.html"><h3>Outdoor Kitchen</h3><p>Cook under the deck in a space that stays dry.</p><span class="ho-go">See the idea</span></a>
@@ -243,9 +311,14 @@
 
 <section class="section-pad bg-offwhite">
 <div class="container">
+<div class="ho-buy-split">
 <div class="section-head">
 <h2 style="color:var(--navy)">How to Buy AmeriDex</h2>
 <p>Buy through an authorized dealer, through your builder, or direct from AmeriDex. To find a builder, request a quote and we'll match you.</p>
+</div>
+<figure class="ho-photo">
+<img alt="A woman reads in an armchair in the dry space under a white soffit ceiling." height="1152" loading="lazy" src="assets/img/lifestyle/reading-nook-under-deck.jpg" width="864"/>
+</figure>
 </div>
 <div class="ho-grid">
 <a class="ho-card" href="samples-request.html"><h3>Request Free Samples</h3><p>See the boards and the black Dexerdry seal before you decide.</p><span class="ho-go">Request samples</span></a>
