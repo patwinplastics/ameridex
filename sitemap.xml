@@ -550,4 +550,14 @@
       <image:caption>Diagram of a TV spot in the dry space under an elevated AmeriDex deck</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.ameridex.com/blog/which-way-should-deck-boards-run.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.ameridex.com/assets/img/blog/which-way-deck-boards-run.jpg</image:loc>
+      <image:caption>Top-view diagram of AmeriDex deck boards run parallel vs perpendicular to the house</image:caption>
+    </image:image>
+  </url>
 </urlset>
