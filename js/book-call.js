@@ -696,3 +696,63 @@ var ameridexBooking = (function () {
     resetSubmit();
   });
 })();
+
+
+(function () {
+  'use strict';
+  if (typeof document === 'undefined') return;
+
+  var toggle = document.getElementById('book-fallback-toggle');
+  var panel = document.getElementById('book-fallback');
+  var calError = document.getElementById('book-cal-error');
+  var embedRoot = document.getElementById('my-cal-inline-15-minute-project-call');
+
+  function openFallback() {
+    if (!panel || !toggle) return;
+    panel.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+  }
+
+  function closeFallback() {
+    if (!panel || !toggle) return;
+    panel.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  if (toggle && panel) {
+    toggle.addEventListener('click', function () {
+      if (panel.hidden) openFallback();
+      else closeFallback();
+    });
+  }
+
+  function calIframe() {
+    return embedRoot ? embedRoot.querySelector('iframe') : null;
+  }
+
+  function markLoaded() {
+    if (embedRoot) embedRoot.setAttribute('data-cal-loaded', '1');
+    if (calError) calError.hidden = true;
+  }
+
+  function markFailed() {
+    if (embedRoot) embedRoot.setAttribute('data-cal-loaded', '0');
+    if (calError) calError.hidden = false;
+  }
+
+  if (!embedRoot) return;
+
+  var started = Date.now();
+  var timer = setInterval(function () {
+    var iframe = calIframe();
+    if (iframe && (iframe.getAttribute('src') || iframe.src)) {
+      clearInterval(timer);
+      markLoaded();
+      return;
+    }
+    if (Date.now() - started > 12000) {
+      clearInterval(timer);
+      if (!calIframe()) markFailed();
+    }
+  }, 300);
+})();
