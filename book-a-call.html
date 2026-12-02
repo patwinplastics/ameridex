@@ -121,8 +121,71 @@
 <p>Contractors and dealers welcome: talk pricing, ordering, install questions, or becoming a dealer.</p>
 </div>
 </section>
-<section class="section-pad bg-offwhite">
+<section class="book-icons-band">
 <div class="container">
+<ul class="book-icons">
+<li>
+<svg aria-hidden="true" fill="none" height="32" viewBox="0 0 32 32" width="32"><circle cx="16" cy="16" r="12.5" stroke="currentColor" stroke-width="2"/><path d="M16 9v8l5 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+<span>15 Minutes</span>
+</li>
+<li>
+<svg aria-hidden="true" fill="none" height="32" viewBox="0 0 32 32" width="32"><path d="M8 16.5 13 21.5 24 10.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="16" cy="16" r="12.5" stroke="currentColor" stroke-width="2"/></svg>
+<span>Free, No Pressure</span>
+</li>
+<li>
+<svg aria-hidden="true" fill="none" height="32" viewBox="0 0 32 32" width="32"><circle cx="16" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/><path d="M7.5 24.5c1.6-3.6 4.7-5.5 8.5-5.5s6.9 1.9 8.5 5.5" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg>
+<span>Talk to a Real Person</span>
+</li>
+</ul>
+</div>
+</section>
+<section class="book-stage">
+<div class="container">
+<div class="book-stage-grid">
+<aside class="book-personal">
+<figure class="book-team">
+<picture>
+<source srcset="assets/img/book-a-call/team-headset.webp" type="image/webp"/>
+<img alt="A smiling AmeriDex team member wearing a headset, ready to take a project call." height="864" width="1152" src="assets/img/book-a-call/team-headset.jpg"/>
+</picture>
+</figure>
+<figure class="book-lifestyle">
+<picture>
+<source srcset="assets/img/book-a-call/lifestyle-dry-space.webp" type="image/webp"/>
+<img alt="A couple sits at a table on a dry patio under a finished white soffit, with a raised PVC deck and black cable railing above." height="864" loading="lazy" width="1152" src="assets/img/book-a-call/lifestyle-dry-space.jpg"/>
+</picture>
+</figure>
+<h2 id="book-project-heading">What's Your Project?</h2>
+<div aria-labelledby="book-project-heading" class="book-project-picker" id="book-project-picker" role="group">
+<button aria-pressed="false" data-project="new-deck" type="button">New Deck</button>
+<button aria-pressed="false" data-project="re-deck" type="button">Re-Deck</button>
+<button aria-pressed="false" data-project="dry-space" type="button">Under-Deck Dry Space</button>
+<button aria-pressed="false" data-project="porch" type="button">Porch</button>
+<button aria-pressed="false" data-project="trade" type="button">Contractor/Dealer</button>
+</div>
+<p class="book-project-line" id="book-project-line">Choose a project type, then pick a time in the calendar.</p>
+<details class="book-cover">
+<summary>What We'll Cover</summary>
+<ul>
+<li>Your deck size and layout</li>
+<li>Colors and samples</li>
+<li>Pricing</li>
+<li>Your questions</li>
+<li>For contractors and dealers: ordering, install questions, or becoming a dealer</li>
+</ul>
+</details>
+<p class="book-next-open" hidden="" id="book-next-open"></p>
+</aside>
+<div class="book-cal-col">
+<div class="book-thanks" hidden="" id="book-thanks">
+<h2>You're Booked</h2>
+<p>Thanks. Your 15-minute project call is set, and a calendar invite is on its way.</p>
+<div class="book-thanks-actions">
+<a class="btn btn-red" href="samples-request.html">Request Free Samples</a>
+<a class="btn btn-outline-navy" href="https://designer.ameridex.com/" rel="noopener" target="_blank">Design in 3D<span class="sr-only"> (opens in a new tab)</span></a>
+</div>
+</div>
+<div class="book-cal-panel" id="book-cal-panel">
 <div class="book-cal-embed-wrap">
 <!-- Cal inline embed code begins -->
 <div id="my-cal-inline-15-minute-project-call" class="book-cal-embed" style="width:100%;height:100%;overflow:scroll"></div>
@@ -167,10 +230,25 @@
       light: {"cal-brand":"#0A2A4E"}
     }
   });
+  Cal.ns["15-minute-project-call"]("on", {
+    action: "bookingSuccessful",
+    callback: function () {
+      if (typeof window.ameridexShowBookingThanks === "function") window.ameridexShowBookingThanks();
+    }
+  });
+  Cal.ns["15-minute-project-call"]("on", {
+    action: "bookingSuccessfulV2",
+    callback: function () {
+      if (typeof window.ameridexShowBookingThanks === "function") window.ameridexShowBookingThanks();
+    }
+  });
 </script>
 <!-- Cal inline embed code ends -->
 </div>
 <p hidden="" class="book-cal-status" id="book-cal-error">The calendar could not load. You can send us a preferred time below, or call <a href="tel:18002179206">800-217-9206</a> or email <a href="mailto:sales@ameridex.com">sales@ameridex.com</a>.</p>
+</div>
+</div>
+</div>
 <p class="book-fallback-lead"><button aria-controls="book-fallback" aria-expanded="false" class="book-fallback-toggle" id="book-fallback-toggle" type="button">Prefer we reach out? Send us your preferred time</button></p>
 
 <div hidden="" class="book-fallback" id="book-fallback">

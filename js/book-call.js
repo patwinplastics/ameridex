@@ -756,3 +756,166 @@ var ameridexBooking = (function () {
     }
   }, 300);
 })();
+
+
+(function () {
+  'use strict';
+  if (typeof document === 'undefined') return;
+
+  var CAL_NS = '15-minute-project-call';
+  var CAL_LINK = 'ameridex/15-minute-project-call';
+  var QUESTION_ID = 'What-are-you-working-on';
+  var PROJECTS = {
+    'new-deck': {
+      cal: 'New deck',
+      line: 'You are booking a call about a new deck.',
+      notes: ''
+    },
+    're-deck': {
+      cal: 'Re-deck',
+      line: 'You are booking a call about a re-deck.',
+      notes: ''
+    },
+    'dry-space': {
+      cal: 'Under-deck dry space',
+      line: 'You are booking a call about an under-deck dry space.',
+      notes: ''
+    },
+    'porch': {
+      cal: 'Porch',
+      line: 'You are booking a call about a porch.',
+      notes: ''
+    },
+    'trade': {
+      cal: 'Other',
+      line: 'You are booking a call as a contractor or dealer.',
+      notes: 'Contractor or dealer inquiry.'
+    }
+  };
+
+  var picker = document.getElementById('book-project-picker');
+  var lineEl = document.getElementById('book-project-line');
+  var thanksEl = document.getElementById('book-thanks');
+  var calPanel = document.getElementById('book-cal-panel');
+  var nextEl = document.getElementById('book-next-open');
+  var selectedKey = '';
+
+  function nsApi() {
+    try {
+      return window.Cal && Cal.ns && Cal.ns[CAL_NS];
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function mountCalEmbed() {
+    var root = document.getElementById('my-cal-inline-15-minute-project-call');
+    var api = nsApi();
+    if (!root || !api) return;
+    root.innerHTML = '';
+    var config = { layout: 'month_view', theme: 'light' };
+    var project = selectedKey ? PROJECTS[selectedKey] : null;
+    if (project) {
+      config[QUESTION_ID] = project.cal;
+      if (project.notes) config.notes = project.notes;
+    }
+    api('inline', {
+      elementOrSelector: '#my-cal-inline-15-minute-project-call',
+      config: config,
+      calLink: CAL_LINK
+    });
+  }
+
+  function showThanks() {
+    if (thanksEl) thanksEl.hidden = false;
+    if (calPanel) calPanel.hidden = true;
+    var lifestyle = document.querySelector('.book-lifestyle');
+    if (lifestyle) lifestyle.hidden = true;
+    if (thanksEl && thanksEl.focus) {
+      thanksEl.setAttribute('tabindex', '-1');
+      thanksEl.focus();
+    }
+  }
+
+  window.ameridexShowBookingThanks = showThanks;
+
+  if (picker) {
+    picker.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('button[data-project]') : null;
+      if (!btn) return;
+      selectedKey = btn.getAttribute('data-project');
+      Array.prototype.forEach.call(picker.querySelectorAll('button[data-project]'), function (el) {
+        el.setAttribute('aria-pressed', el === btn ? 'true' : 'false');
+      });
+      var project = PROJECTS[selectedKey];
+      if (lineEl && project) lineEl.textContent = project.line;
+      mountCalEmbed();
+    });
+  }
+
+  function formatNextOpen(iso) {
+    var date = new Date(iso);
+    if (isNaN(date.getTime())) return '';
+    var pretty = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      weekday: 'long',
+      month: 'long',
+      day: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true
+    }).format(date);
+    pretty = String(pretty).replace(/\u202f/g, ' ').replace(/\u00a0/g, ' ');
+    return 'Next Open Time: ' + pretty + ' ET';
+  }
+
+  function loadNextOpen() {
+    if (!nextEl || !window.fetch) return;
+    var now = new Date();
+    var end = new Date(now.getTime() + 21 * 24 * 60 * 60 * 1000);
+    function ymd(date) {
+      var parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'America/New_York',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).formatToParts(date);
+      var map = {};
+      parts.forEach(function (part) { map[part.type] = part.value; });
+      return map.year + '-' + map.month + '-' + map.day;
+    }
+    var url = 'https://api.cal.com/v2/slots?eventTypeSlug=15-minute-project-call&username=ameridex&start=' +
+      encodeURIComponent(ymd(now)) + '&end=' + encodeURIComponent(ymd(end)) + '&timeZone=America/New_York';
+    fetch(url, {
+      headers: { 'cal-api-version': '2024-09-04', 'Accept': 'application/json' }
+    }).then(function (res) {
+      if (!res.ok) throw new Error('slots ' + res.status);
+      return res.json();
+    }).then(function (payload) {
+      var data = payload && payload.data;
+      if (!data) throw new Error('no slots');
+      var dates = Object.keys(data).sort();
+      var i, j, slots, start, when;
+      for (i = 0; i < dates.length; i++) {
+        slots = data[dates[i]] || [];
+        for (j = 0; j < slots.length; j++) {
+          start = slots[j] && slots[j].start;
+          if (!start) continue;
+          when = new Date(start);
+          if (when.getTime() > now.getTime()) {
+            var label = formatNextOpen(start);
+            if (!label) return;
+            nextEl.textContent = label;
+            nextEl.hidden = false;
+            return;
+          }
+        }
+      }
+    }).catch(function () {
+      nextEl.hidden = true;
+      nextEl.textContent = '';
+    });
+  }
+
+  loadNextOpen();
+})();

@@ -242,3 +242,200 @@
 @media (max-width: 640px) {
   .book-cal-embed { min-height: 640px; }
 }
+
+/* Booking page layout: icons, personal column, calendar stage */
+.book-icons-band {
+  background: var(--cream);
+  border-bottom: 1px solid var(--divider);
+}
+.book-icons {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 1.15rem 0 1.2rem;
+}
+.book-icons li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+.book-icons svg {
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  color: var(--red);
+}
+.book-stage {
+  background: #f3eee6;
+  padding: 2.25rem 0 3rem;
+}
+.book-stage-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.book-personal {
+  background: var(--white);
+  border: 1px solid var(--divider);
+  border-radius: 4px;
+  padding: 1.15rem 1.15rem 1.3rem;
+}
+.book-team {
+  margin: 0 0 1.15rem;
+}
+.book-team img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.book-personal h2,
+.book-thanks h2 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: var(--navy);
+  margin: 0 0 0.75rem;
+}
+.book-project-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.book-project-picker button {
+  appearance: none;
+  border: 1px solid var(--navy);
+  background: var(--white);
+  color: var(--navy);
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  line-height: 1.2;
+  padding: 0.5rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.book-project-picker button:hover,
+.book-project-picker button:focus-visible {
+  background: var(--navy);
+  color: #fff;
+  outline: none;
+}
+.book-project-picker button[aria-pressed="true"] {
+  background: var(--navy);
+  color: #fff;
+}
+.book-project-line {
+  margin: 0.85rem 0 0;
+  color: #333;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.book-cover {
+  margin-top: 1.1rem;
+  border-top: 1px solid var(--divider);
+  padding-top: 0.85rem;
+}
+.book-cover summary {
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 800;
+  color: var(--navy);
+  font-size: 1.02rem;
+  list-style: none;
+}
+.book-cover summary::-webkit-details-marker { display: none; }
+.book-cover summary::after {
+  content: " +";
+  font-weight: 700;
+  color: var(--red);
+}
+.book-cover[open] summary::after { content: " \2212"; }
+.book-cover summary:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+.book-cover ul {
+  margin: 0.7rem 0 0;
+  padding: 0 0 0 1.15rem;
+  color: #333;
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+.book-cover li { margin: 0.2rem 0; }
+.book-next-open {
+  margin: 1rem 0 0;
+  padding: 0.7rem 0.8rem;
+  background: var(--cream);
+  border-radius: 4px;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.book-cal-col {
+  min-width: 0;
+}
+.book-lifestyle {
+  margin: 0 0 1.15rem;
+}
+.book-lifestyle img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.book-thanks {
+  background: var(--white);
+  border: 1px solid var(--divider);
+  border-radius: 4px;
+  padding: 1.5rem 1.4rem;
+}
+.book-thanks p {
+  margin: 0 0 1.1rem;
+  color: #333;
+  line-height: 1.55;
+  max-width: 42rem;
+}
+.book-thanks-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.book-stage .book-fallback-lead { margin-top: 1.5rem; }
+
+@media (max-width: 980px) {
+  .book-stage-grid {
+    grid-template-columns: 1fr;
+  }
+  .book-cal-col { order: 1; }
+  .book-personal { order: 2; }
+  .book-team { display: none; }
+  .book-lifestyle {
+    max-height: 200px;
+    overflow: hidden;
+    margin: 0 0 1rem;
+  }
+  .book-lifestyle img { max-height: 200px; aspect-ratio: auto; }
+  .book-icons {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+    padding: 1rem 0;
+  }
+}
+@media (max-width: 640px) {
+  .book-stage { padding: 1.4rem 0 2.25rem; }
+}
