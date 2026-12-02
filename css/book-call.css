@@ -364,6 +364,12 @@
   font-size: 1.02rem;
   list-style: none;
 }
+.book-cover summary h2 {
+  display: inline;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
 .book-cover summary::-webkit-details-marker { display: none; }
 .book-cover summary::after {
   content: " +";
