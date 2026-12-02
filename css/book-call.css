@@ -224,8 +224,7 @@
 }
 .book-cal-status a { color: var(--red); font-weight: 700; }
 .book-fallback-lead {
-  margin: 1.75rem 0 0;
-  max-width: 70ch;
+  margin: 0;
 }
 .book-fallback-toggle {
   display: inline;
@@ -290,7 +289,7 @@
   display: grid;
   grid-template-columns: 260px minmax(0, 1fr);
   gap: 1.5rem;
-  align-items: stretch;
+  align-items: start;
 }
 .book-personal {
   background: var(--white);
@@ -427,12 +426,42 @@
   flex-wrap: wrap;
   gap: 0.7rem;
 }
-.book-cal-col .book-next-open {
-  margin: 1rem 0 0;
+.book-cal-panel,
+.book-cal-embed-wrap,
+.book-cal-cues {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
 }
-.book-cal-col .book-fallback-lead {
-  margin: auto 0 0;
-  padding-top: 1.15rem;
+.book-cal-cues {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 16px 0 0;
+  padding: 0.7rem 0.9rem;
+  background: var(--cream);
+  border-radius: 4px;
+}
+.book-cal-cues .book-next-open {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.book-cal-cues .book-fallback-lead {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  flex: 0 1 auto;
+  text-align: right;
+}
+.book-cal-cues:has(#book-next-open[hidden]) {
+  justify-content: flex-start;
+}
+.book-cal-cues:has(#book-next-open[hidden]) .book-fallback-lead {
+  text-align: left;
 }
 
 @media (max-width: 980px) {
@@ -452,6 +481,14 @@
     grid-template-columns: 1fr;
     gap: 0.65rem;
     padding: 1rem 0;
+  }
+  .book-cal-cues {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .book-cal-cues .book-fallback-lead {
+    text-align: left;
   }
 }
 @media (max-width: 640px) {
