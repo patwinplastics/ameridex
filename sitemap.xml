@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/patio-under-a-deck.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -276,7 +276,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/nj-shore-deck-guide.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -360,7 +360,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/homeowners.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -482,7 +482,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/under-deck-hot-tub.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -515,8 +515,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.ameridex.com/under-deck-outdoor-shower.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.ameridex.com/under-deck-bar.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
