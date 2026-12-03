@@ -254,3 +254,10 @@ JSON-LD still uses `og.jpg`. To add or rebuild a card, add the page to `PAGES` i
 (needs Playwright and Chrome). Diagram cards reuse the page's own inline SVG;
 photo cards that use AI images carry a "Design Inspiration" tag. AI source
 photos made only for cards live in `assets/img/og/sources/`.
+
+2026-12-03: About, Gallery, Contact and Plan Your Project now have their own
+cards too (`about.jpg` uses the real founders trade show photo, `gallery.jpg`
+and `contact-us.jpg` use real gallery photos 03 and 02, `plan-your-project.jpg`
+uses the color swatches). A photo visual can take a CSS background position
+after `@`, e.g. `photo:team/ameridex-team-trade-show-900.jpg@center 18%`.
+Contact's LocalBusiness JSON-LD keeps `og.jpg` like the Organization block.

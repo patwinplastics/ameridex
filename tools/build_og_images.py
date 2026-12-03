@@ -55,6 +55,10 @@ PAGES = {
  "second-story-deck-waterproofing": ("second-story-deck-waterproofing.html", "AmeriDex Guide", "Second-Story Deck Waterproofing: Keep the Patio Below Dry", "photo:gallery/05-deck-installed.jpg", ""),
  "blog": ("blog.html", "The AmeriDex Blog", "Decks, Drainage and the Space Underneath", "blog-index", "Diagrams For Illustration Only"),
  "homeowners": ("homeowners.html", "For Homeowners", "Plan a Dry Space Under Your Deck", "photo:gallery/05-deck-installed.jpg", "Design Inspiration"),
+ "about": ("about.html", "About AmeriDex", "Built by People Who Install, Invent and Manufacture", "photo:team/ameridex-team-trade-show-900.jpg@center 18%", ""),
+ "gallery": ("gallery.html", "AmeriDex Gallery", "Decks and the Dry Space Below", "photo:gallery/03-deck-side.jpg", ""),
+ "contact-us": ("contact-us.html", "Contact AmeriDex", "Talk to Us About Samples, Quotes and Your Deck", "photo:gallery/02-deck-detail.jpg", ""),
+ "plan-your-project": ("plan-your-project.html", "Plan Your Project", "Pick a Color, Get Samples and a Quote", "swatches", "AmeriDex Colors"),
 }
 
 def data_uri(path, max_w=1400):
@@ -134,7 +138,8 @@ def build(slug, page):
     if visual.endswith(".svg"):
         return diagram_html(kicker, title, (IMG / visual).read_text(), tag)
     if visual.startswith("photo:"):
-        return photo_html(kicker, title, data_uri(IMG / visual[6:]), tag)
+        path, _, pos = visual[6:].partition("@")
+        return photo_html(kicker, title, data_uri(IMG / path), tag, pos or "center")
     if visual.startswith("cropbox:"):
         _, f, box = visual.split(":")
         im = Image.open(IMG / f).convert("RGB").crop(tuple(int(v) for v in box.split(",")))
