@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-wider-than-20-feet.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -176,7 +176,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-slope-for-drainage.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -270,7 +270,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/installing-ameridex-pro-guide.html</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -558,12 +558,22 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/which-way-should-deck-boards-run.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.ameridex.com/assets/img/blog/which-way-deck-boards-run.jpg</image:loc>
       <image:caption>Top-view diagram of AmeriDex deck boards run parallel vs perpendicular to the house</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ameridex.com/blog/deck-joist-spacing.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.ameridex.com/assets/img/blog/deck-joist-spacing.jpg</image:loc>
+      <image:caption>Top-view diagram of AmeriDex deck joists at 16 inches on center laid out from a center joist</image:caption>
     </image:image>
   </url>
   <url>
