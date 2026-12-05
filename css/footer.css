@@ -9,6 +9,7 @@
 .shared-footer a{color:var(--foot-muted);text-decoration:none}
 .shared-footer .footer-main>div>a:not(:has(img)){display:block;font-size:12px;line-height:1.6;font-weight:400;margin:12px 0;padding:0}
 .shared-footer .footer-facebook svg{display:inline-block;width:14px;height:14px;margin:0 6px 0 0;vertical-align:-2px}
+.shared-footer .footer-x svg{display:inline-block;width:14px;height:14px;margin:0 6px 0 0;vertical-align:-2px}
 .shared-footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .shared-footer :focus-visible{outline:3px solid #d6263a;outline-offset:4px}
 .shared-footer .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;max-width:1400px;margin:45px auto 0;padding-top:22px;border-top:1px solid var(--foot-line);font-size:10px;color:var(--foot-muted)}
