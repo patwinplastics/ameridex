@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-wider-than-20-feet.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/water-dripping-through-deck-boards.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -574,12 +574,22 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-joist-spacing.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.ameridex.com/assets/img/blog/deck-joist-spacing.jpg</image:loc>
       <image:caption>Top-view diagram of AmeriDex deck joists at 16 inches on center laid out from a center joist</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ameridex.com/blog/deck-board-spacing.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.ameridex.com/assets/img/blog/deck-board-spacing.jpg</image:loc>
+      <image:caption>Top-view diagram of where the gaps go on an AmeriDex deck: 1/8 inch between sealed boards, 1/4 inch over gutters, and a 1/8 inch picture frame gap</image:caption>
     </image:image>
   </url>
   <url>
