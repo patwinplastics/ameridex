@@ -20,6 +20,7 @@ PAGES = {
  "under-deck-drainage-new-jersey": ("under-deck-drainage-new-jersey.html", "AmeriDex Guide", "Under Deck Drainage in New Jersey", "svg", "Diagram For Illustration Only"),
  "under-deck-pool-patio": ("under-deck-pool-patio.html", "AmeriDex Guide", "Pool Patio Under a Deck: Shade and a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-bar": ("under-deck-bar.html", "AmeriDex Guide", "Outdoor Bar Under a Deck: Serve in a Dry Space", "svg", "Diagram For Illustration Only"),
+ "under-deck-dining-area": ("under-deck-dining-area.html", "AmeriDex Guide", "Outdoor Dining Under a Deck: Eat in a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-workshop": ("under-deck-workshop.html", "AmeriDex Guide", "Workshop Under a Deck: Work in a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-home-gym": ("under-deck-home-gym.html", "AmeriDex Guide", "Home Gym Under a Deck: Work Out in a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-carport": ("under-deck-carport.html", "AmeriDex Guide", "Carport Under a Deck: Park in a Dry Space", "svg", "Diagram For Illustration Only"),
