@@ -68,7 +68,7 @@ def parse_cards(html):
         href = re.search(r'href="(blog/[^"]+\.html)"', c)
         pic = re.search(r"<picture\b.*?</picture>", c, re.S) or re.search(r"<img\b[^>]*>", c)
         kicker = re.search(r'<p class="kicker"[^>]*>(.*?)</p>', c, re.S)
-        title = re.search(r"<h3[^>]*>(.*?)</h3>", c, re.S)
+        title = re.search(r"<(h[23])[^>]*>(.*?)</\1>", c, re.S)
         excerpt = re.search(r'<p style="flex:1;">(.*?)</p>', c, re.S)
         date = re.search(r'color:#777;">\s*([A-Z][a-z]+ \d{1,2}, \d{4})\s*</p>', c)
         missing = [n for n, m in [("link", href), ("image", pic), ("category", kicker),
@@ -81,7 +81,7 @@ def parse_cards(html):
             fail(f"card #{order + 1} has an unreadable date: {date.group(1)!r}")
         posts.append({
             "order": order, "href": href.group(1), "picture": pic.group(0),
-            "kicker": strip_tags(kicker.group(1)), "title": strip_tags(title.group(1)),
+            "kicker": strip_tags(kicker.group(1)), "title": strip_tags(title.group(2)),
             "excerpt": excerpt.group(1).strip(), "date": d, "date_text": date.group(1),
         })
     return posts
