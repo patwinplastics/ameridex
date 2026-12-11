@@ -117,7 +117,7 @@
     }
     .dos-donts-card.dos { background: #f0faf4; border: 1px solid #b7dfc8; }
     .dos-donts-card.donts { background: #fff4f3; border: 1px solid #f5b8b2; }
-    .dos-donts-card h4 {
+    .dos-donts-card h4, .dos-donts-grid .dos-donts-card h3 {
       font-family: var(--font-display);
       font-size: 0.9rem;
       font-weight: 800;
@@ -125,8 +125,9 @@
       text-transform: uppercase;
       margin: 0 0 0.85rem;
     }
-    .dos-donts-card.dos h4 { color: #1e7d45; }
-    .dos-donts-card.donts h4 { color: #c0392b; }
+    .dos-donts-card.dos h4, .dos-donts-card.dos h3 { color: #1e7d45; }
+    .dos-donts-grid .dos-donts-card h3 { line-height: 1.05; }
+    .dos-donts-card.donts h4, .dos-donts-card.donts h3 { color: #c0392b; }
     .dos-donts-card ul { margin: 0; padding-left: 1.1rem; }
     .dos-donts-card ul li { font-size: 0.97rem; margin-bottom: 0.5rem; color: var(--navy); }
     .faq-block { margin: 2rem 0 2.5rem; }
@@ -259,7 +260,7 @@
 <h2>Dos and Don'ts at a glance</h2>
 <div class="dos-donts-grid">
 <div class="dos-donts-card dos">
-<h4>Do</h4>
+<h3>Do</h3>
 <ul>
 <li>Rinse with a garden hose regularly</li>
 <li>Use mild dish soap and a soft-bristle brush</li>
@@ -271,7 +272,7 @@
 </ul>
 </div>
 <div class="dos-donts-card donts">
-<h4>Do Not</h4>
+<h3>Do Not</h3>
 <ul>
 <li>Use undiluted chlorine bleach or bleach above 3%</li>
 <li>Use abrasive scrub pads or steel wool</li>

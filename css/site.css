@@ -533,7 +533,8 @@ section { position: relative; }
   padding: 2rem;
   height: 100%;
 }
-.card h3 {
+.card h3,
+.card h2 {
   font-size: 1.5rem;
   margin-bottom: 0.75rem;
   margin-top: 1rem;
@@ -1816,7 +1817,8 @@ section { position: relative; }
   border-top: 1px solid rgba(10,42,78,0.12);
 }
 .form-section:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-.form-section h3 {
+.form-section h3,
+.form-section h2 {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 1rem;
@@ -2311,7 +2313,8 @@ section { position: relative; }
   gap: 1.5rem;
 }
 @media (min-width: 768px) { .direct-contact-grid { grid-template-columns: repeat(3, 1fr); } }
-.direct-contact-grid h4 {
+.direct-contact-grid h4,
+.direct-contact-grid h3 {
   font-family: var(--font-display);
   font-weight: 800;
   font-size: 0.85rem;
