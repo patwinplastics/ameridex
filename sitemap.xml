@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.ameridex.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -140,13 +140,13 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/clear-snow-off-pvc-deck.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -430,7 +430,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-gutters-waterproof-deck.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -440,7 +440,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-over-walkout-basement.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -612,6 +612,16 @@
     <image:image>
       <image:loc>https://www.ameridex.com/assets/img/blog/rain-blowing-under-deck.jpg</image:loc>
       <image:caption>Side-view diagram of wind-driven rain blowing in from the open side of a raised deck, with a dry zone near the house and numbered ways to shield the open side</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ameridex.com/blog/ice-under-deck.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.ameridex.com/assets/img/blog/ice-under-deck.jpg</image:loc>
+      <image:caption>Side-view diagram of snowmelt dripping through a gapped deck and refreezing on the patio below, with five numbered spots where ice forms</image:caption>
     </image:image>
   </url>
   <url>
