@@ -123,7 +123,8 @@ def main():
     pattern = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.S)
     block = START + "\n" + build_card(newest) + END + "\n"
     if not pattern.search(home):
-        fail("LATEST-POST markers not found in index.html")
+        print("update_homepage_latest_post: LATEST-POST markers not found in index.html; skipping homepage feature card")
+        return
     updated = pattern.sub(lambda _: block, home, count=1)
     if updated != home:
         HOME.write_text(updated, encoding="utf-8")
