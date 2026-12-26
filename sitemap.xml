@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.ameridex.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/second-story-deck-waterproofing.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -140,7 +140,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/patio-under-a-deck.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -360,7 +360,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/homeowners.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -440,7 +440,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/deck-over-walkout-basement.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -460,7 +460,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/under-deck-play-area.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -488,7 +488,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/musty-smell-mold-under-deck.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -528,13 +528,19 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/under-deck-drainage-new-jersey.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ameridex.com/under-deck-drainage-pennsylvania.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.ameridex.com/under-deck-drainage-new-york.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -590,7 +596,7 @@
   </url>
   <url>
     <loc>https://www.ameridex.com/blog/outdoor-tv-under-deck.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -646,6 +652,16 @@
     <image:image>
       <image:loc>https://www.ameridex.com/assets/img/blog/ice-under-deck.jpg</image:loc>
       <image:caption>Side-view diagram of snowmelt dripping through a gapped deck and refreezing on the patio below, with five numbered spots where ice forms</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ameridex.com/blog/between-joist-deck-drainage.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.ameridex.com/assets/img/blog/between-joist-deck-drainage.jpg</image:loc>
+      <image:caption>Cross-section diagram comparing between-joist trough drainage with above-joist sealed AmeriDex decking</image:caption>
     </image:image>
   </url>
   <url>
