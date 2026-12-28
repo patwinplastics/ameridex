@@ -25,6 +25,7 @@ PAGES = {
  "under-deck-bar": ("under-deck-bar.html", "AmeriDex Guide", "Outdoor Bar Under a Deck: Serve in a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-dining-area": ("under-deck-dining-area.html", "AmeriDex Guide", "Outdoor Dining Under a Deck: Eat in a Dry Space", "svg", "Diagram For Illustration Only"),
   "under-deck-shed": ("under-deck-shed.html", "AmeriDex Guide", "Under Deck Shed: Build a Dry Storage Shed Below", "svg", "Under Deck Guide"),
+ "under-deck-drainage-for-contractors": ("under-deck-drainage-for-contractors.html", "AmeriDex Guide", "Under Deck Drainage for Contractors", "svg", "Contractor Guide"),
  "under-deck-lounge-area": ("under-deck-lounge-area.html", "AmeriDex Guide", "Under Deck Lounge Area: A Dry Spot to Relax", "svg", "Diagram For Illustration Only"),
  "under-deck-workshop": ("under-deck-workshop.html", "AmeriDex Guide", "Workshop Under a Deck: Work in a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-home-gym": ("under-deck-home-gym.html", "AmeriDex Guide", "Home Gym Under a Deck: Work Out in a Dry Space", "svg", "Diagram For Illustration Only"),
