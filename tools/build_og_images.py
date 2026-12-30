@@ -21,6 +21,7 @@ PAGES = {
  "under-deck-drainage-charleston-sc": ("under-deck-drainage-charleston-sc.html", "AmeriDex Guide", "Under Deck Drainage in Charleston, SC", "svg", "Lowcountry Deck Guide"),
  "under-deck-drainage-pennsylvania": ("under-deck-drainage-pennsylvania.html", "AmeriDex Guide", "Under Deck Drainage in Pennsylvania", "svg", "Pennsylvania Deck Guide"),
  "under-deck-drainage-new-york": ("under-deck-drainage-new-york.html", "AmeriDex Guide", "Under Deck Drainage in New York", "svg", "New York Deck Guide"),
+ "under-deck-ground-cover": ("under-deck-ground-cover.html", "AmeriDex Guide", "Under Deck Ground Cover: Gravel, Pavers, or Concrete", "svg", "Under Deck Guide"),
  "under-deck-pool-patio": ("under-deck-pool-patio.html", "AmeriDex Guide", "Pool Patio Under a Deck: Shade and a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-bar": ("under-deck-bar.html", "AmeriDex Guide", "Outdoor Bar Under a Deck: Serve in a Dry Space", "svg", "Diagram For Illustration Only"),
  "under-deck-dining-area": ("under-deck-dining-area.html", "AmeriDex Guide", "Outdoor Dining Under a Deck: Eat in a Dry Space", "svg", "Diagram For Illustration Only"),
