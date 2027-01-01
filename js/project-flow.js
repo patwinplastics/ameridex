@@ -90,6 +90,13 @@
       if(sample){
         ['width','depth','project','use','inspiration'].forEach(k=>{
           let input=form.querySelector(`[name="planning_${k}"]`);
+          if(k==='width'||k==='depth'){
+            if(input && input.type!=='hidden'){
+              if(!input.value && state[k]) input.value=state[k];
+              state[k]=number(input.value);
+              return;
+            }
+          }
           if(!input){input=el('input');input.type='hidden';input.name='planning_'+k;form.append(input)}
           input.value=state[k];
         });
@@ -102,6 +109,19 @@
       });
       const sync=()=>{state.color=[...document.querySelectorAll('.color-pick.selected')].map(b=>b.dataset.color).filter(c=>colors.includes(c)).join(',');refresh()};
       form.addEventListener('click',()=>queueMicrotask(sync));
+      form.addEventListener('input',sync);
+      form.addEventListener('change',sync);
+      form.addEventListener('submit',e=>{
+        const width=form.querySelector('[name="planning_width"]');
+        const depth=form.querySelector('[name="planning_depth"]');
+        const valid=field=>field && field.value!=='' && Number.isFinite(Number(field.value)) && Number(field.value)>=4 && Number(field.value)<=100;
+        if(!valid(width) || !valid(depth)){
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          (valid(width)?depth:width)?.reportValidity?.();
+          (valid(width)?depth:width)?.focus();
+        }
+      });
       sync();
     } else {
       if(state.width)quote.value=state.width;
